@@ -1,0 +1,127 @@
+{
+  "B001": [
+    false,
+    false,
+    false
+  ],
+  "B002": [
+    false,
+    true,
+    true
+  ],
+  "B003": [
+    false,
+    true,
+    false
+  ],
+  "B004": [
+    false,
+    true,
+    true
+  ],
+  "B005": [
+    false,
+    true,
+    true
+  ],
+  "S001": [
+    false,
+    false,
+    true
+  ],
+  "S002": [
+    false,
+    false,
+    false
+  ],
+  "S003": [
+    false,
+    false,
+    true
+  ],
+  "S004": [
+    false,
+    true,
+    false
+  ],
+  "S005": [
+    false,
+    false,
+    false
+  ],
+  "G002": [
+    false,
+    true,
+    false
+  ],
+  "G003": [
+    false,
+    false,
+    false
+  ],
+  "G004": [
+    false,
+    true,
+    false
+  ],
+  "G005": [
+    false,
+    true,
+    false
+  ],
+  "G006": [
+    false,
+    false,
+    false
+  ],
+  "D001": [
+    false,
+    false,
+    false
+  ],
+  "D002": [
+    false,
+    false,
+    true
+  ],
+  "D003": [
+    false,
+    false,
+    false
+  ],
+  "D004": [
+    false,
+    false,
+    false
+  ],
+  "D005": [
+    false,
+    false,
+    false
+  ],
+  "K001": [
+    false,
+    false,
+    false
+  ],
+  "K002": [
+    false,
+    false,
+    false
+  ],
+  "K003": [
+    false,
+    false,
+    false
+  ],
+  "K004": [
+    false,
+    false,
+    false
+  ],
+  "K005": [
+    false,
+    false,
+    false
+  ]
+}
